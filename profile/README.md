@@ -29,9 +29,19 @@ aiming at single native binaries, WASI and the browser from the same source.
 - **Written by people and coding agents.** Knowledge of Delphi carries over, and
   diagnostics come with suggested fixes and machine-readable output.
 
+Install the latest release on Linux and macOS:
+
 ```sh
-cargo install puy
+curl -fsSL https://github.com/puy-lang/puy/releases/latest/download/install.sh | sh
 ```
+
+On Windows (PowerShell):
+
+```powershell
+irm https://github.com/puy-lang/puy/releases/latest/download/install.ps1 | iex
+```
+
+Then run a program, or start a package with `puy init`:
 
 ```pascal
 program Hello;
@@ -41,7 +51,15 @@ begin
 end.
 ```
 
-Puy is in early development. It does not promise compatibility with Delphi or Free
+```sh
+$ puy run hello.pas
+Hello, Puy!
+```
+
+See [Installation](https://puy-lang.org/getting-started/installation/) on the website for
+the platforms and other ways to install.
+
+Puy 0.1.0 is an early release. It does not promise compatibility with Delphi or Free
 Pascal.
 
 ## Repositories
