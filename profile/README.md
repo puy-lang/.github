@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://puy-lang.org">Website</a> ·
+  <a href="https://puy-lang.org/playground/">Playground</a> ·
   <a href="https://github.com/puy-lang/puy">Source</a> ·
   <a href="https://crates.io/crates/puy">crates.io</a>
 </p>
@@ -57,9 +58,10 @@ Hello, Puy!
 ```
 
 See [Installation](https://puy-lang.org/getting-started/installation/) on the website for
-the platforms and other ways to install.
+the platforms and other ways to install, or try Puy in your browser with the
+[Playground](https://puy-lang.org/playground/).
 
-Puy 0.1.0 is an early release. It does not promise compatibility with Delphi or Free
+Puy 0.2.0 is an early release. It does not promise compatibility with Delphi or Free
 Pascal.
 
 ## Repositories
