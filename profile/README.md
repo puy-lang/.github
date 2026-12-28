@@ -61,7 +61,7 @@ See [Installation](https://puy-lang.org/getting-started/installation/) on the we
 the platforms and other ways to install, or try Puy in your browser with the
 [Playground](https://puy-lang.org/playground/).
 
-Puy 0.2.0 is an early release. It does not promise compatibility with Delphi or Free
+Puy 0.4.0 is an early release. It does not promise compatibility with Delphi or Free
 Pascal.
 
 ## Repositories
